@@ -1,8 +1,8 @@
 # project
-// TODO(user): Add simple overview of use/purpose
+// Test operator - Cronjob 
 
 ## Description
-// TODO(user): An in-depth paragraph about your project and overview of use
+// Test operator - Cronjob - CRD
 
 ## Getting Started
 
